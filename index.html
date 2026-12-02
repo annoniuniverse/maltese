@@ -44,16 +44,34 @@
 
     <!-- SECCIÓN 1: HERO / SLIDER (HOME) -->
     <section id="home" class="relative h-screen w-full overflow-hidden">
-        <!-- Foto 1 -->
-        <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000" style="background-image: url('img/headermaltese.jpeg');"></div>
-        <!-- Foto 2 -->
-        <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('img/headermaltese2.jpeg');"></div>
-        <!-- Foto 3 -->
-        <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('img/headermaltese3.jpeg');"></div>
+        
+        <!-- SLIDE 1 -->
+        <div class="slide absolute inset-0 transition-opacity duration-1000">
+            <!-- Foto celular -->
+            <img src="img/headermaltese-mobile.jpeg" alt="Maltese Mobile 1" class="w-full h-full object-cover md:hidden">
+            <!-- Foto compu -->
+            <img src="img/headermaltese.jpeg" alt="Maltese PC 1" class="w-full h-full object-cover hidden md:block">
+        </div>
 
-        <div class="absolute inset-0 bg-black/40"></div>
+        <!-- SLIDE 2 -->
+        <div class="slide absolute inset-0 transition-opacity duration-1000 opacity-0">
+            <!-- Foto celular -->
+            <img src="img/headermaltese-mobile1.png" alt="Maltese Mobile 2" class="w-full h-full object-cover md:hidden">
+            <!-- Foto compu -->
+            <img src="img/headermaltese2.jpeg" alt="Maltese PC 2" class="w-full h-full object-cover hidden md:block">
+        </div>
 
-        <div class="relative z-10 h-full flex flex-col justify-center items-center text-center px-4">
+        <!-- SLIDE 3 -->
+        <div class="slide absolute inset-0 transition-opacity duration-1000 opacity-0">
+            <!-- Foto celular -->
+            <img src="img/headermaltese-mobile2.png" alt="Maltese Mobile 3" class="w-full h-full object-cover md:hidden">
+            <!-- Foto compu -->
+            <img src="img/headermaltese3.jpeg" alt="Maltese PC 3" class="w-full h-full object-cover hidden md:block">
+        </div>
+
+        <div class="absolute inset-0 bg-black/40 pointer-events-none"></div>
+
+        <div class="relative z-10 h-full flex flex-col justify-center items-center text-center px-4 pointer-events-none">
             <h1 class="text-3xl md:text-5xl font-light tracking-widest mb-4 uppercase text-center">
                 Automotive Engineering
             </h1>
@@ -66,7 +84,9 @@
         <div class="max-w-4xl mx-auto px-6 text-center mb-16">
             <h2 class="text-sm tracking-widest text-gray-400 uppercase mb-4">Tus Servicios</h2>
             <h3 class="text-2xl md:text-4xl font-light mb-6 leading-tight">Todo lo que tu auto necesita, en un solo lugar.</h3>
-            <div class="text-gray-400 font-light text-base md:text-lg max-w-2xl mx-auto space-y-4 text-left md:text-center">
+            
+            <!-- CENTRADO EN MOBILE -->
+            <div class="text-gray-400 font-light text-base md:text-lg max-w-2xl mx-auto space-y-4 text-center">
                 <p>Mantenimiento preventivo, reparaciones y restauraciones, con atención personalizada para cada auto y proyecto. Combinamos años de experiencia con capacitación constante y cuidado de cada detalle.</p>
                 <p>Contamos con herramientas y equipos específicos para trabajar según las especificaciones de cada fabricante. Somos un equipo reducido, involucrado de manera directa en cada trabajo.</p>
             </div>
@@ -107,7 +127,8 @@
                 "Soy Adrián Maltese, técnico superior en electrónica y un apasionado de los autos."
             </p>
             
-            <div class="text-gray-400 font-light text-lg space-y-4 max-w-3xl mx-auto text-left md:text-center">
+            <!-- CENTRADO EN MOBILE -->
+            <div class="text-gray-400 font-light text-lg space-y-4 max-w-3xl mx-auto text-center">
                 <p>Durante años brindé servicio a particulares y empresas, en una operación que atendía más de 400 vehículos por mes. Esa trayectoria me dio la experiencia y el criterio para dar un nuevo paso.</p>
                 <p>Así nació Maltese71: un taller donde volcar mi conocimiento y pasión, con atención personalizada e instalaciones pensadas para cuidar cada detalle. Un espacio donde cada auto tiene su lugar y recibe el tiempo y la dedicación que merece.</p>
             </div>
@@ -119,8 +140,8 @@
         <div class="max-w-4xl mx-auto px-6">
             <h2 class="text-2xl font-light mb-10 uppercase tracking-widest">Visitanos</h2>
             
-            <!-- Los 3 datos en una sola fila -->
-            <div class="flex flex-col md:flex-row justify-center items-start gap-10 md:gap-20 text-gray-400 font-light">
+            <!-- CENTRADO EN MOBILE -->
+            <div class="flex flex-col md:flex-row justify-center items-center gap-10 md:gap-20 text-gray-400 font-light text-center">
                 <div>
                     <h4 class="text-white mb-2 uppercase tracking-widest text-sm">Horario</h4>
                     <p>Lunes a Viernes: 8.30 - 18hs</p>
